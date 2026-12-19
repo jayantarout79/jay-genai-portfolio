@@ -1,0 +1,65 @@
+student_id,name,gender,college_id,branch,year
+101,Abhishek Mishra,M,1,CSE,4
+102,Nibedita Pradhan,F,1,CSE,3
+103,Chinmayee Nayak,F,1,Civil,3
+104,Nibedita Sethi,F,1,Mechanical,3
+105,Chinmayee Behera,F,1,Civil,2
+106,Priyanka Sethi,F,1,Civil,1
+107,Bikash Swain,M,1,Civil,2
+108,Ipsita Sahoo,F,1,Civil,2
+109,Priyanka Jena,F,2,Civil,3
+110,Elina Rout,F,2,Civil,4
+111,Rashmi Sethi,F,2,Mechanical,1
+112,Prasant Jena,M,2,ECE,4
+113,Tapaswini Sethi,F,2,ECE,2
+114,Sagar Das,M,2,Civil,4
+115,Abhishek Panda,M,2,ECE,3
+116,Omkar Panda,M,2,IT,3
+117,Tapaswini Mohanty,F,3,ECE,3
+118,Pragyan Sethi,M,3,Civil,4
+119,Ipsita Mishra,F,3,ECE,2
+120,Rashmi Patra,F,3,CSE,1
+121,Soumya Barik,M,3,Mechanical,4
+122,Rashmi Panda,F,3,Civil,3
+123,Nibedita Behera,F,3,CSE,3
+124,Ipsita Barik,F,3,Civil,2
+125,Prasant Sethi,M,4,IT,4
+126,Rashmi Patra,F,4,Mechanical,1
+127,Elina Das,F,4,IT,4
+128,Monalisa Pradhan,F,4,IT,1
+129,Aditya Rout,M,4,Civil,2
+130,Debasish Sahoo,M,4,IT,4
+131,Sonali Swain,F,4,CSE,3
+132,Tapaswini Patra,F,4,ECE,1
+133,Chinmayee Mohanty,F,5,BCom,1
+134,Lipsa Das,F,5,BSc Maths,1
+135,Jagannath Mishra,M,5,BSc Physics,2
+136,Smruti Mohanty,F,5,BSc Physics,2
+137,Pragyan Jena,M,5,BSc Physics,2
+138,Jagannath Mohanty,M,5,BA Economics,1
+139,Pragyan Mishra,M,5,BSc Maths,2
+140,Elina Mishra,F,5,BSc Physics,1
+141,Rakesh Swain,M,6,BSc Maths,1
+142,Pragyan Das,M,6,BA Economics,1
+143,Lipsa Sahoo,F,6,BSc Physics,2
+144,Debasish Sethi,M,6,BCom,3
+145,Tapaswini Rout,F,6,BA Economics,3
+146,Umakanta Patra,M,6,BCom,3
+147,Satyajit Sethi,M,6,BSc Physics,1
+148,Bhagyashree Sahoo,F,6,BSc Maths,3
+149,Tapaswini Pradhan,F,7,BCom,2
+150,Sagar Jena,M,7,BSc Maths,2
+151,Prasant Barik,M,7,BA Economics,1
+152,Subham Barik,M,7,BCom,1
+153,Sagar Mohanty,M,7,BSc Maths,3
+154,Subham Sethi,M,7,BA Economics,2
+155,Prasant Nayak,M,7,BSc Physics,3
+156,Rakesh Nayak,M,7,BA Economics,1
+157,Sonali Patra,F,8,BCom,3
+158,Sagar Jena,M,8,BCom,2
+159,Ankita Mishra,F,8,BCom,3
+160,Swagatika Swain,F,8,BA Economics,3
+161,Monalisa Swain,F,8,BSc Maths,3
+162,Ankita Mohanty,F,8,BSc Physics,1
+163,Bikash Das,M,8,BA Economics,2
+164,Chinmayee Das,F,8,BSc Maths,2
